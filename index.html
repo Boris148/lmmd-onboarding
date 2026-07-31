@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Onboarding — Last Minute Media Deals</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: #f4f5f8;
+    color: #1a1d28;
+  }
+  .hero {
+    background: #11223f;
+    color: #ffffff;
+    padding: 34px 20px 88px;
+    text-align: center;
+  }
+  .hero img { height: 54px; margin-bottom: 20px; }
+  .hero h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; }
+  .hero h1 span { color: #d4af37; }
+  .hero p { font-size: 16px; color: #c6cbd8; max-width: 620px; margin: 0 auto; line-height: 1.5; }
+  .steps {
+    max-width: 860px; margin: -52px auto 0; padding: 0 20px;
+    display: flex; gap: 14px;
+  }
+  .step {
+    flex: 1; background: #ffffff; border: 1px solid #e2e4ea; border-radius: 10px;
+    padding: 16px 18px; box-shadow: 0 6px 18px rgba(17,34,63,0.10);
+  }
+  .step .n {
+    display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center;
+    background: #9c7a16; color: #fff; border-radius: 50%; font-size: 13px; font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .step b { display: block; font-size: 14.5px; color: #11223f; margin-bottom: 3px; }
+  .step p { font-size: 12.5px; color: #555a6e; line-height: 1.4; }
+  .formwrap {
+    max-width: 860px; margin: 26px auto 0; padding: 0 20px 10px;
+  }
+  .formcard {
+    background: #ffffff; border: 1px solid #e2e4ea; border-radius: 12px;
+    padding: 10px 8px 4px; box-shadow: 0 6px 18px rgba(17,34,63,0.06);
+  }
+  .formwrap h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 1.4px;
+    color: #9c7a16; font-weight: 700; margin: 0 0 10px 6px;
+  }
+  iframe { width: 100%; border: none; min-height: 1400px; }
+  .foot {
+    text-align: center; padding: 26px 20px 34px; font-size: 12px; color: #6b7088; line-height: 1.6;
+  }
+  .foot b { color: #3a3f52; }
+  @media (max-width: 700px) {
+    .steps { flex-direction: column; margin-top: -40px; }
+    .hero h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img src="lmm-logo.jpg" alt="Last Minute Media Deals">
+  <h1>Let's Get Your Campaign <span>Live</span></h1>
+  <p>Welcome aboard. This short onboarding form gives our media buying team everything needed to build your high-intent campaign — most clients are live within 2 weeks.</p>
+</div>
+
+<div class="steps">
+  <div class="step">
+    <span class="n">1</span>
+    <b>Complete the form below</b>
+    <p>Your business info, offer, budget, and who you want to reach.</p>
+  </div>
+  <div class="step">
+    <span class="n">2</span>
+    <b>Grant Meta asset access</b>
+    <p>We'll walk you through sharing your ad account &amp; page — takes 5 minutes.</p>
+  </div>
+  <div class="step">
+    <span class="n">3</span>
+    <b>We build &amp; launch</b>
+    <p>Campaign built on our intent-data stack, live within 2 weeks, weekly reporting.</p>
+  </div>
+</div>
+
+<div class="formwrap">
+  <div class="formcard">
+    <iframe
+      src="https://api.leadconnectorhq.com/widget/form/lL7l1ki2G6GnxhJqICKq"
+      id="inline-lL7l1ki2G6GnxhJqICKq"
+      title="Media Buying - Meta - Onboarding Form"></iframe>
+  </div>
+</div>
+
+<div class="foot">
+  <b>Last Minute Media Deals</b><br>
+  Questions? Email <b>rich@lastminutemediadeals.com</b> — we typically reply same day.
+</div>
+
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<script>
+  // If the resizer handshake fails (blocked script, ad-blocker), force-show the form
+  setTimeout(function () {
+    var f = document.getElementById('inline-lL7l1ki2G6GnxhJqICKq');
+    if (!f) return;
+    var s = getComputedStyle(f);
+    if (s.visibility === 'hidden' || s.opacity === '0' || f.offsetHeight < 400) {
+      f.style.cssText = 'width:100%;border:none;height:1550px;opacity:1;visibility:visible;position:static;pointer-events:auto;overflow:auto;';
+      f.setAttribute('scrolling', 'yes');
+    }
+  }, 4000);
+</script>
+</body>
+</html>
